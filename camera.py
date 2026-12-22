@@ -1,8 +1,8 @@
 from picamera2 import Picamera2
 from time import sleep
 import os
-camera = PiCamera2()
-camera.start_preview()
+camera = Picamera2()
+camera.start()
 sleep(5)
-camera.capture(f'{os.getcwd()}/image.jpg')
-camera.stop_preview()
+camera.capture_file(f'{os.getcwd()}/image.jpg')
+camera.stop()
